@@ -1,15 +1,6 @@
 ![GitHub Profile Views](https://komarev.com/ghpvc/?username=minhthong2514&color=blue)
 
 <h2 align="center">Hi, I'm Thong👋</h2>
-<p align="center">
-  <table align="center">
-    <tr>
-      <td><img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=minhthong2514&theme=material_palenight" height="150"/></td>
-      <td><img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=minhthong2514&theme=transparent&utcOffset=7" height="150"/></td>
-      <td><img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=minhthong2514&theme=material_palenight" height="150"/></td>
-    </tr>
-  </table>
-</p>
 
 ## SKILLS:
 <table align="center">
